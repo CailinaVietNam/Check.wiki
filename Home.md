@@ -9,5 +9,3 @@ Cung cấp những bài viết làm đẹp và review mỹ phẩm của các chu
 Add: 1020 Bà Hom, Phường 6, Quận 6, TPHCM
 
 Hotline: +84 564522486
-
-Website: [https://cailina.vn/](https://cailina.vn/)
